@@ -1,0 +1,11 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+psutil>=6,<8
+pywin32>=306; platform_system == "Windows"
+Pillow>=10,<13; platform_system == "Windows"
+winrt-runtime>=3.2; platform_system == "Windows"
+winrt-Windows.Foundation>=3.2; platform_system == "Windows"
+winrt-Windows.Graphics.Imaging>=3.2; platform_system == "Windows"
+winrt-Windows.Media.Ocr>=3.2; platform_system == "Windows"
+winrt-Windows.Storage>=3.2; platform_system == "Windows"
+winrt-Windows.Storage.Streams>=3.2; platform_system == "Windows"

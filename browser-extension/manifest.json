@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "WorkMemory Local Context",
+  "version": "0.1.0",
+  "description": "Sends active tab title and URL to the local WorkMemory dashboard when enabled.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0j/GwOe12PF7JoRNLCqbc7q1VvU6KRgngbMSZ84A8Cr0BDSNBmAQTZ47FGfJd7EKkVBNSOovRbcUzEhoqTekP4203BeJ0EUJ2/foKyv8zv3oJvfXAuohWDjMupHfzDzmc1Jdz99PK2KSoIGA6/UGKLqtjig5fZoiBDb6UvYgBW8hZFztLgAcnt5Qi7ax9IcZlU4FyHYtYJ9OlMh8fkqbZygLz06Iq2UKCHL9b8rijahO0RPit/Dxb1HZ73DKI1MI1F4IIY2zv682P89ipiuqM5RXntmjxNOVIomrfZG9KzucUfHG8Es51RHGqVSwMry1XwogPmwy7UuApWi6phRHjQIDAQAB",
+  "permissions": ["tabs", "alarms"],
+  "host_permissions": ["http://127.0.0.1:8765/*"],
+  "background": { "service_worker": "service-worker.js" }
+}
